@@ -1,6 +1,6 @@
 # Platform Libraries
 
-The platform and third-party library files are not committed directly to this repository.
+https://github.com/qkgao-silas/TC264-CTRV-EKF/releases/tag/v0.1.0
 
 ## Download and Restore
 
