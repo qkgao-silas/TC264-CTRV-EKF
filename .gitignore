@@ -1,0 +1,68 @@
+# =========================================================
+# Embedded / AURIX project ignore rules
+# =========================================================
+
+# ADS / winIDEA generated workspace files
+.ads/
+
+# Common IDE / project cache
+.settings/
+.metadata/
+.vscode/
+.idea/
+
+# Build output directories
+Debug/
+Release/
+build/
+out/
+Output/
+Bin/
+obj/
+Objects/
+
+# Temporary / intermediate files
+*.o
+*.d
+*.dep
+*.map
+*.lst
+*.elf
+*.hex
+*.bin
+*.srec
+*.a
+*.axf
+*.bak
+*.tmp
+*.swp
+*.orig
+
+# Log / report files
+*.log
+*.xgrf
+*.xjrf
+*.xqrf
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Compressed packages
+*.7z
+*.rar
+
+# Python cache (if helper scripts are added later)
+__pycache__/
+*.pyc
+
+# If you want to ignore generated docs later, uncomment below:
+# docs/*.png
+
+# Platform and third-party libraries are distributed separately
+libraries/*
+!libraries/README.md
+
+# Compressed library packages and archives
+*.zip
