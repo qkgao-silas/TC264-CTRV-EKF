@@ -47,7 +47,7 @@ The repository contains the application source code, project configuration, link
 
 The following diagram summarizes the runtime data flow of the project, from sensors and interrupts to preprocessing, CTRV-EKF fusion, and application-layer navigation / control.
 
-![CTRV-EKF System Architecture](docs/ctrv_ekf_system_diagram.png)
+![CTRV-EKF System Architecture](docs/ctrv_ekf_readme_compact.svg)
 
 ### Architecture Notes
 
